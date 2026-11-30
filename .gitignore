@@ -3,5 +3,6 @@ Thumbs.db
 .vscode/
 *.log
 
-# Oryginały zdjęć (źródła, nie na deploy)
+# Oryginały zdjęć i materiały wideo (źródła, nie na deploy)
 zdjecia do analizy/
+*.mp4

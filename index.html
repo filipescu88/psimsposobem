@@ -3,39 +3,259 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Psim Sposobem — Szkolenie psów | Zofia Krzemińska</title>
-  <meta name="description" content="Psim Sposobem — profesjonalne szkolenie i wychowanie psów. Trenerka Zofia Krzemińska. Olsztyn i okolice — dojazd do klienta lub zajęcia nad Jeziorem Długim." />
+  <title>Trener i behawiorysta psów Olsztyn — Psim Sposobem</title>
+  <meta name="description" content="Behawiorysta i trener psów w Olsztynie — Zofia Krzemińska (Psim Sposobem). Szkolenie psów, konsultacje behawioralne i spacery socjalizacyjne z dojazdem." />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2f4334" />
   <link rel="canonical" href="https://psimsposobem.pl/" />
 
   <!-- Open Graph / social preview -->
-  <meta property="og:title" content="Psim Sposobem — Szkolenie psów" />
-  <meta property="og:description" content="Profesjonalne szkolenie i wychowanie psów. Trenerka Zofia Krzemińska." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://psimsposobem.pl" />
   <meta property="og:locale" content="pl_PL" />
+  <meta property="og:site_name" content="Psim Sposobem" />
+  <meta property="og:url" content="https://psimsposobem.pl/" />
+  <meta property="og:title" content="Trener i behawiorysta psów Olsztyn — Psim Sposobem" />
+  <meta property="og:description" content="Szkolenie psów, konsultacje behawioralne i spacery socjalizacyjne w Olsztynie i okolicach. Trenerka i behawiorystka Zofia Krzemińska." />
+  <meta property="og:image" content="https://psimsposobem.pl/assets/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Zofia Krzemińska, trenerka i behawiorystka psów z Olsztyna, z dwoma labradorami nad jeziorem" />
 
+  <!-- X / Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Trener i behawiorysta psów Olsztyn — Psim Sposobem" />
+  <meta name="twitter:description" content="Indywidualne szkolenie psów, konsultacje behawioralne i spacery socjalizacyjne w Olsztynie i okolicach. Zofia Krzemińska." />
+  <meta name="twitter:image" content="https://psimsposobem.pl/assets/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Zofia Krzemińska z dwoma labradorami nad jeziorem w Olsztynie" />
+
+  <!-- Fonts & LCP preload -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/assets/hero.webp" fetchpriority="high" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="css/style.css?v=3" />
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="stylesheet" href="/css/style.css?v=4" />
+
+  <!-- Dane strukturalne JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://psimsposobem.pl/#website",
+        "url": "https://psimsposobem.pl/",
+        "name": "Psim Sposobem",
+        "description": "Trener i behawiorysta psów w Olsztynie — Zofia Krzemińska",
+        "inLanguage": "pl-PL",
+        "publisher": { "@id": "https://psimsposobem.pl/#business" }
+      },
+      {
+        "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": "https://psimsposobem.pl/#business",
+        "name": "Psim Sposobem — Trener i behawiorysta psów Olsztyn",
+        "alternateName": "Psim Sposobem",
+        "url": "https://psimsposobem.pl/",
+        "description": "Indywidualne szkolenie psów, konsultacje i pakiety behawioralne oraz kameralne spacery socjalizacyjne w Olsztynie i okolicach z dojazdem do klienta.",
+        "email": "zkrzeminska25@gmail.com",
+        "priceRange": "70–500 PLN",
+        "image": "https://psimsposobem.pl/assets/og-cover.jpg",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://psimsposobem.pl/assets/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "founder": { "@id": "https://psimsposobem.pl/#zofia" },
+        "employee": { "@id": "https://psimsposobem.pl/#zofia" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Olsztyn",
+          "addressRegion": "warmińsko-mazurskie",
+          "addressCountry": "PL"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 53.7842,
+          "longitude": 20.4648
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Olsztyn" },
+          { "@type": "City", "name": "Ostróda" },
+          { "@type": "AdministrativeArea", "name": "Stawiguda" },
+          { "@type": "AdministrativeArea", "name": "Dywity" },
+          { "@type": "AdministrativeArea", "name": "Barczewo" },
+          { "@type": "AdministrativeArea", "name": "Jonkowo" },
+          { "@type": "AdministrativeArea", "name": "Gietrzwałd" },
+          { "@type": "AdministrativeArea", "name": "Województwo warmińsko-mazurskie" }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/psim.sposobem/",
+          "https://www.tiktok.com/@psim.sposobem",
+          "https://www.facebook.com/psimsposobem"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Oferta szkolenia i konsultacji behawioralnych w Olsztynie",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "url": "https://psimsposobem.pl/szkolenie-psow-olsztyn/",
+              "priceCurrency": "PLN",
+              "price": "120",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Trening indywidualny psa w Olsztynie",
+                "description": "Indywidualne zajęcia szkoleniowe (1 godzina) — posłuszeństwo, komendy użytkowe, chodzenie na luźnej smyczy i praca na spacerze."
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://psimsposobem.pl/konsultacja-behawioralna-olsztyn/",
+              "priceCurrency": "PLN",
+              "price": "200",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Konsultacja behawioralna psa w Olsztynie",
+                "description": "Spotkanie diagnostyczne (do 1,5 godziny) przy problemach takich jak lęki, reaktywność czy nadpobudliwość wraz z planem pracy."
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://psimsposobem.pl/konsultacja-behawioralna-olsztyn/",
+              "priceCurrency": "PLN",
+              "price": "500",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Pakiet behawioralny (3 spotkania)",
+                "description": "Cykl trzech spotkań z behawiorystą psów — konsekwentna praca nad zachowaniem i wsparcie na każdym etapie zmian."
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://psimsposobem.pl/spacery-socjalizacyjne-olsztyn/",
+              "priceCurrency": "PLN",
+              "price": "70",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Spacer socjalizacyjny dla psów w Olsztynie",
+                "description": "Grupowy spacer (do 2 godzin, maksymalnie 6 osób) uczący spokojnych spotkań z innymi psami i ludźmi."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://psimsposobem.pl/#zofia",
+        "name": "Zofia Krzemińska",
+        "jobTitle": "Trener i behawiorysta psów",
+        "url": "https://psimsposobem.pl/#o-mnie",
+        "image": "https://psimsposobem.pl/assets/zofia.webp",
+        "worksFor": { "@id": "https://psimsposobem.pl/#business" },
+        "knowsAbout": [
+          "Szkolenie psów",
+          "Behawiorystyka psów",
+          "Konsultacje behawioralne",
+          "Spacery socjalizacyjne",
+          "Wychowanie szczeniąt",
+          "Pozytywne wzmocnienie"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/psim.sposobem/",
+          "https://www.tiktok.com/@psim.sposobem",
+          "https://www.facebook.com/psimsposobem"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://psimsposobem.pl/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Kiedy wybrać behawiorystę psów, a kiedy indywidualny trening?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trening indywidualny sprawdzi się, gdy chcesz nauczyć psa podstaw posłuszeństwa, przywołania, spokojnego chodzenia na smyczy albo dobrze poprowadzić szczeniaka. Konsultacja behawioralna jest właściwym krokiem przy trudniejszych zachowaniach wynikających z emocji — takich jak lęki, lęk separacyjny, reaktywność na psy lub ludzi, nadpobudliwość czy problemy po adopcji."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ile kosztuje trener i behawiorysta psów w Olsztynie w Psim Sposobem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Indywidualny trening psa (1 godzina) kosztuje 120 zł, konsultacja behawioralna (do 1,5 godziny) 200 zł, pakiet behawioralny 3 spotkań 500 zł, a grupowy spacer socjalizacyjny (do 2 godzin, maks. 6 osób) 70 zł."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gdzie odbywają się zajęcia i czy możliwy jest dojazd poza Olsztyn?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zajęcia odbywają się w Olsztynie — w plenerze (m.in. w okolicach Jeziora Długiego) lub z dojazdem do domu opiekuna we wszystkich dzielnicach miasta. Po wcześniejszym ustaleniu możliwy jest także dojazd do okolicznych miejscowości oraz dalej w regionie, m.in. w kierunku Stawigudy, Dywit, Barczewa, Jonkowa, Gietrzwałdu czy Ostródy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jak wygląda pierwsza konsultacja behawioralna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spotkanie trwa do 1,5 godziny i obejmuje szczegółowy wywiad o codziennym życiu psa, jego zdrowiu i historii, obserwację zachowania w naturalnych warunkach oraz omówienie przyczyn problemu. Po konsultacji otrzymujesz dopasowany, praktyczny plan pracy do wdrożenia krok po kroku."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jakimi metodami pracujesz z psami?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pracuję wyłącznie metodami opartymi na pozytywnym wzmocnieniu, zrozumieniu psiej komunikacji i budowaniu wzajemnego zaufania — bez przemocy, kar fizycznych i narzędzi awersyjnych. Zależy mi na trwałych efektach oraz dobrym samopoczuciu psa i opiekuna."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy prowadzisz zajęcia ze szczeniakami i psami ze schroniska?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak. Indywidualne spotkania świetnie sprawdzają się zarówno w pierwszych miesiącach ze szczeniakiem (nauka zasad domowych, socjalizacja, smycz), jak i w przypadku psów dorosłych czy adoptowanych, które potrzebują spokojnego wprowadzenia w nowe środowisko."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jak przygotować psa na pierwszy trening lub spacer socjalizacyjny?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zabierz dobrze dopasowane szelki lub wygodną obrożę, klasyczną dłuższą smycz (nie automatyczną flexi), ulubione miękkie przysmaki w dużej ilości oraz wodę dla psa. Jeśli pies przyjmuje leki lub ma problemy zdrowotne, koniecznie poinformuj o tym przed spotkaniem."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <!-- ===== NAV ===== -->
   <header class="nav" id="top">
     <div class="container nav__inner">
-      <a href="#top" class="brand">
+      <a href="/" class="brand">
         <span class="brand__mark" aria-hidden="true">🐾</span>
         <span class="brand__text">Psim Sposobem</span>
       </a>
       <nav class="nav__links" aria-label="Główna nawigacja">
         <a href="#o-mnie">O mnie</a>
-        <a href="#oferta">Oferta</a>
+        <a href="/konsultacja-behawioralna-olsztyn/">Behawiorysta</a>
+        <a href="/szkolenie-psow-olsztyn/">Szkolenie</a>
+        <a href="/spacery-socjalizacyjne-olsztyn/">Spacery</a>
         <a href="#cennik">Cennik</a>
-        <a href="#galeria">Galeria</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
       <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
@@ -44,190 +264,363 @@
     </div>
   </header>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero">
-    <div class="container hero__inner">
-      <div class="hero__copy">
-        <p class="eyebrow">Szkolenie i wychowanie psów</p>
-        <h1>Zrozum swojego psa.<br />Trenuj <em>psim sposobem</em>.</h1>
-        <p class="lead">
-          Spokojne, oparte na zrozumieniu podejście do szkolenia.
-          Pomagam budować dobrą relację między Tobą a Twoim psem —
-          bez przemocy, z głową i sercem.
-        </p>
-        <div class="hero__cta">
-          <a href="#kontakt" class="btn btn--primary">Umów konsultację</a>
-          <a href="#oferta" class="btn btn--ghost">Zobacz ofertę</a>
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Trener i behawiorysta psów · Olsztyn i okolice</p>
+          <h1>Trener i behawiorysta psów w Olsztynie</h1>
+          <p class="hero__slogan">Zrozum swojego psa. Trenuj <em>psim sposobem</em>.</p>
+          <p class="lead">
+            Spokojne szkolenie psów i konsultacje behawioralne oparte na zrozumieniu psich emocji.
+            Pomagam budować dobrą relację między Tobą a Twoim psem — bez przemocy, z głową i sercem,
+            z dojazdem w Olsztynie i okolicach lub na zajęciach nad Jeziorem Długim.
+          </p>
+          <div class="hero__cta">
+            <a href="#kontakt" class="btn btn--primary">Umów konsultację</a>
+            <a href="#oferta" class="btn btn--ghost">Oferta i cennik</a>
+          </div>
+          <p class="hero__by">Trenerka i behawiorystka <strong>Zofia Krzemińska</strong></p>
         </div>
-        <p class="hero__by">Trenerka <strong>Zofia Krzemińska</strong></p>
-      </div>
 
-      <div class="hero__media">
-        <img class="hero__img" src="assets/hero.webp"
-             alt="Zofia Krzemińska z dwoma labradorami nad jeziorem"
-             width="1290" height="887" loading="eager" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== O MNIE ===== -->
-  <section id="o-mnie" class="section">
-    <div class="container grid-2">
-      <img class="portrait-img" src="assets/zofia.webp"
-           alt="Zofia Krzemińska, trenerka psów, z labradorem nad jeziorem"
-           width="508" height="1100" loading="lazy" />
-      <div>
-        <p class="eyebrow">O mnie</p>
-        <h2>Cześć, jestem Zofia</h2>
-        <p>
-          Szkolenie psów to moja pasja i codzienność. Wierzę, że najlepsze
-          efekty przychodzą wtedy, gdy rozumiemy, dlaczego pies robi to, co robi —
-          dlatego pracuję metodami opartymi na pozytywnym wzmocnieniu i wzajemnym zaufaniu.
-        </p>
-        <ul class="checklist">
-          <li>Indywidualne podejście do każdego psa</li>
-          <li>Metody przyjazne i bez przemocy</li>
-          <li>Wsparcie również dla opiekuna</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== OFERTA ===== -->
-  <section id="oferta" class="section section--alt">
-    <div class="container">
-      <div class="section__head">
-        <p class="eyebrow">Oferta i cennik</p>
-        <h2>Jak mogę pomóc</h2>
-        <p class="section__intro">
-          Zajęcia prowadzę w Olsztynie i okolicach — z dojazdem do klienta
-          lub podczas spotkań nad Jeziorem Długim.
-        </p>
-      </div>
-
-      <div class="cards" id="cennik">
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">🦮</div>
-          <h3>Trening</h3>
-          <p>Indywidualne zajęcia szkoleniowe — komendy, posłuszeństwo i praca na spacerze, dopasowane do Twojego psa.</p>
-          <p class="card__price"><span class="card__price-amount">120 zł</span><span class="card__price-meta">1 godzina</span></p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">🧠</div>
-          <h3>Konsultacja behawioralna</h3>
-          <p>Spotkanie diagnostyczne przy problemach: lęki, reaktywność, nadpobudliwość — z planem pracy dla Was.</p>
-          <p class="card__price"><span class="card__price-amount">200 zł</span><span class="card__price-meta">do 1,5 godziny</span></p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">📋</div>
-          <h3>Pakiet behawioralny</h3>
-          <p>Trzy spotkania — konsekwentna praca nad zachowaniem psa i wsparcie na każdym etapie zmian.</p>
-          <p class="card__price"><span class="card__price-amount">500 zł</span><span class="card__price-meta">3 spotkania</span></p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">🐾</div>
-          <h3>Spacer socjalizacyjny</h3>
-          <p>Grupowy spacer w małym gronie — nauka spokojnych spotkań z innymi psami i ludźmi.</p>
-          <p class="card__price"><span class="card__price-amount">70 zł</span><span class="card__price-meta">do 2 godz. · max&nbsp;6&nbsp;osób</span></p>
-        </article>
-      </div>
-
-      <p class="pricing-note">
-        Ceny dotyczą zajęć w Olsztynie i okolicach. Zapisy i pytania — przez
-        <a href="#kontakt">formularz kontaktowy</a> lub na socialach:
-        <a href="https://instagram.com/psim.sposobem" target="_blank" rel="noopener">Instagram</a> ·
-        <a href="https://www.tiktok.com/@psim.sposobem" target="_blank" rel="noopener">TikTok</a> ·
-        <a href="https://www.facebook.com/psimsposobem" target="_blank" rel="noopener">Facebook</a>.
-      </p>
-    </div>
-  </section>
-
-  <!-- ===== GALERIA ===== -->
-  <section id="galeria" class="section">
-    <div class="container">
-      <div class="section__head">
-        <p class="eyebrow">Galeria</p>
-        <h2>Zdjęcia z treningów</h2>
-        <p class="section__intro">Chwile z naszych treningów i spacerów.</p>
-      </div>
-      <div class="gallery">
-        <img src="assets/galeria-1.webp" alt="Spacer z psami nad jeziorem" loading="lazy" />
-        <img src="assets/galeria-2.webp" alt="Trening na spacerze przy promenadzie w Olsztynie" loading="lazy" />
-        <img src="assets/galeria-3.webp" alt="Pies w lesie podczas zajęć" loading="lazy" />
-        <img src="assets/galeria-4.webp" alt="Biały owczarek szwajcarski nad wodą" loading="lazy" />
-        <img src="assets/galeria-5.webp" alt="Mały pies na smyczy podczas spaceru" loading="lazy" />
-        <img src="assets/galeria-6.webp" alt="Border collie podczas treningu" loading="lazy" />
-        <img src="assets/galeria-7.webp" alt="Uśmiechnięta uczestniczka spaceru z psami na leśnej ścieżce" loading="lazy" />
-        <img src="assets/galeria-8.webp" alt="Grupa właścicieli z psami podczas treningu w lesie" loading="lazy" />
-        <img src="assets/galeria-9.webp" alt="Trzy osoby z psami na smyczach na leśnej ścieżce" loading="lazy" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== KONTAKT ===== -->
-  <section id="kontakt" class="section section--alt">
-    <div class="container grid-2">
-      <div>
-        <p class="eyebrow">Kontakt</p>
-        <h2>Zapraszam do kontaktu</h2>
-        <p>Masz pytania albo chcesz umówić zajęcia? Napisz przez formularz albo odezwij się na socialach — odpiszę najszybciej, jak to możliwe.</p>
-
-        <ul class="contact-list">
-          <li>
-            <span class="contact-list__icon" aria-hidden="true">📍</span>
-            <span><strong>Gdzie pracuję</strong><br />Olsztyn i okolice — dojazd do klienta lub zajęcia nad Jeziorem Długim</span>
-          </li>
-          <li>
-            <span class="contact-list__icon" aria-hidden="true">✉️</span>
-            <span><strong>E-mail</strong><br /><a href="mailto:zkrzeminska25@gmail.com">zkrzeminska25@gmail.com</a></span>
-          </li>
-        </ul>
-
-        <div class="socials">
-          <a class="social" href="https://instagram.com/psim.sposobem" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.86s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2Zm0 1.95c-3.15 0-3.52.01-4.76.07-.9.04-1.39.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.32-.28.81-.32 1.71-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.04.9.19 1.39.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.13.81.28 1.71.32 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c.9-.04 1.39-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.32.28-.81.32-1.71.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.04-.9-.19-1.39-.32-1.71a2.85 2.85 0 0 0-.69-1.06 2.85 2.85 0 0 0-1.06-.69c-.32-.13-.81-.28-1.71-.32-1.24-.06-1.61-.07-4.76-.07Zm0 3.32a4.53 4.53 0 1 1 0 9.06 4.53 4.53 0 0 1 0-9.06Zm0 1.95a2.58 2.58 0 1 0 0 5.16 2.58 2.58 0 0 0 0-5.16Zm5.77-2.17a1.06 1.06 0 1 1-2.12 0 1.06 1.06 0 0 1 2.12 0Z"/></svg>
-            <span>Instagram</span>
-          </a>
-          <a class="social" href="https://www.tiktok.com/@psim.sposobem" target="_blank" rel="noopener" aria-label="TikTok">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.1v12.05a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.78.12V8.4a5.7 5.7 0 0 0-.78-.05A5.66 5.66 0 1 0 15.5 14V8.3a7.34 7.34 0 0 0 4.32 1.38V6.58a4.3 4.3 0 0 1-3.22-.76Z"/></svg>
-            <span>TikTok</span>
-          </a>
-          <a class="social" href="https://www.facebook.com/psimsposobem" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
-            <span>Facebook</span>
-          </a>
+        <div class="hero__media">
+          <img class="hero__img" src="/assets/hero.webp"
+               alt="Zofia Krzemińska, trenerka i behawiorystka psów z Olsztyna, z dwoma labradorami nad jeziorem"
+               width="1290" height="887" loading="eager" fetchpriority="high" />
         </div>
       </div>
+    </section>
 
-      <div>
-        <form class="contact-form" action="https://airform.io/zkrzeminska25@gmail.com" method="POST">
-          <input type="hidden" name="temat" value="Nowa wiadomość ze strony psimsposobem.pl" />
-          <!-- honeypot antyspam (sprawdzany w js/main.js); ukrycie inline, żeby nie zależało od cache CSS -->
-          <input type="text" name="firma" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
-
-          <div class="form-row">
-            <label for="cf-name">Imię i nazwisko</label>
-            <input id="cf-name" type="text" name="name" required placeholder="Jak się do Ciebie zwracać?" />
-          </div>
-          <div class="form-row">
-            <label for="cf-email">E-mail</label>
-            <input id="cf-email" type="email" name="email" required placeholder="twoj@email.pl" />
-          </div>
-          <div class="form-row">
-            <label for="cf-dog">Pies (rasa, wiek)</label>
-            <input id="cf-dog" type="text" name="pies" placeholder="np. labrador, 8 miesięcy" />
-          </div>
-          <div class="form-row">
-            <label for="cf-msg">Wiadomość</label>
-            <textarea id="cf-msg" name="message" rows="5" required placeholder="Opisz krótko, w czym mogę pomóc..."></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary">Wyślij wiadomość</button>
-          <p class="form-status" role="status" aria-live="polite" hidden></p>
-          <p class="form-note">Wysyłając formularz, zgadzasz się na kontakt w sprawie zapytania.</p>
-        </form>
+    <!-- ===== O MNIE ===== -->
+    <section id="o-mnie" class="section">
+      <div class="container grid-2">
+        <img class="portrait-img" src="/assets/zofia.webp"
+             alt="Zofia Krzemińska, trenerka i behawiorystka psów z Olsztyna, z labradorem nad jeziorem"
+             width="508" height="1100" loading="lazy" decoding="async" />
+        <div>
+          <p class="eyebrow">O mnie</p>
+          <h2>Zofia Krzemińska — trenerka i behawiorystka psów z Olsztyna</h2>
+          <p>
+            Szkolenie psów i praca z ich zachowaniem to moja pasja i codzienność.
+            Ukończyłam kurs behawiorystyki psów i wierzę, że najlepsze, najtrwalsze efekty
+            przychodzą wtedy, gdy najpierw rozumiemy, dlaczego pies zachowuje się w określony sposób —
+            zamiast jedynie tłumić objawy.
+          </p>
+          <p class="mt-sm">
+            Pracuję metodami opartymi na pozytywnym wzmocnieniu, spokojnej komunikacji i budowaniu
+            wzajemnego zaufania. Każde spotkanie dopasowuję do temperamentu psa, jego potrzeb i codziennego
+            rytmu rodziny, a w nagłych lub nasilonych zmianach zachowania zwracam też uwagę na wykluczenie
+            podłoża zdrowotnego we współpracy z lekarzem weterynarii.
+          </p>
+          <ul class="checklist">
+            <li>Indywidualne podejście do psa — od szczeniaka po psa dorosłego i po adopcji</li>
+            <li>Wiedza behawiorystyczna i metody przyjazne, w 100% bez przemocy</li>
+            <li>Konkretny plan działania i realne wsparcie dla opiekuna między spotkaniami</li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- ===== W JAKICH PROBLEMACH POMAGAM ===== -->
+    <section id="problemy" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">W czym mogę pomóc</p>
+          <h2>W jakich problemach pomagam opiekunom i psom</h2>
+          <p class="section__intro">
+            Niezależnie od tego, czy potrzebujesz wsparcia behawiorysty przy trudnych emocjach,
+            czy praktycznego treningu na co dzień — dobieramy plan dopasowany do Waszej sytuacji.
+          </p>
+        </div>
+
+        <div class="problems-grid">
+          <article class="problem-card">
+            <h3>Lęki i lęk separacyjny</h3>
+            <p>Trudności z zostawaniem samemu w domu, lęk przed dźwiękami, nowymi miejscami lub obcymi ludźmi — budujemy poczucie bezpieczeństwa krok po kroku.</p>
+          </article>
+          <article class="problem-card">
+            <h3>Reaktywność i szczekanie</h3>
+            <p>Wyskakiwanie, oszczekiwanie innych psów, rowerzystów czy przechodniów na spacerze — uczymy spokojnych reakcji i bezpiecznego mijania się.</p>
+          </article>
+          <article class="problem-card">
+            <h3>Ciągnięcie na smyczy i przywołanie</h3>
+            <p>Praktyczna nauka luźnej smyczy, skutecznego powrotu na zawołanie i skupienia na opiekunie nawet przy rozproszeniach w mieście i w lesie.</p>
+          </article>
+          <article class="problem-card">
+            <h3>Nadpobudliwość i brak wyciszenia</h3>
+            <p>Pies, który nie potrafi odpoczywać, skacze na gości lub szybko wpada w ekscytację — pracujemy nad samokontrolą i balansem emocji.</p>
+          </article>
+          <article class="problem-card">
+            <h3>Wychowanie szczeniaka</h3>
+            <p>Dobry start w nowym domu: zasady codzienności, mądra socjalizacja, nauka czystości, pierwsze spacery i unikanie typowych błędów.</p>
+          </article>
+          <article class="problem-card">
+            <h3>Pies ze schroniska i po adopcji</h3>
+            <p>Spokojna adaptacja do nowego środowiska, odbudowa zaufania do człowieka i łagodne przepracowanie trudnych doświadczeń z przeszłości.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OFERTA ===== -->
+    <section id="oferta" class="section">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Oferta i cennik</p>
+          <h2>Szkolenie psów i konsultacje behawioralne — oferta i cennik</h2>
+          <p class="section__intro">
+            Zajęcia prowadzę w Olsztynie i okolicach — z dojazdem do domu opiekuna
+            lub podczas spotkań w terenie, m.in. nad Jeziorem Długim.
+          </p>
+        </div>
+
+        <div class="cards" id="cennik">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🦮</div>
+            <h3>Trening indywidualny</h3>
+            <p>Indywidualne szkolenie psa — komendy użytkowe, posłuszeństwo, luźna smycz i praca na spacerze, dopasowane do wieku i możliwości psa.</p>
+            <a href="/szkolenie-psow-olsztyn/" class="card__link">Szczegóły treningu →</a>
+            <p class="card__price"><span class="card__price-amount">120 zł</span><span class="card__price-meta">1 godzina</span></p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🧠</div>
+            <h3>Konsultacja behawioralna</h3>
+            <p>Spotkanie diagnostyczne przy problemach: lęki, reaktywność, nadpobudliwość czy trudności domowe — z indywidualnym planem pracy dla Was.</p>
+            <a href="/konsultacja-behawioralna-olsztyn/" class="card__link">Szczegóły konsultacji →</a>
+            <p class="card__price"><span class="card__price-amount">200 zł</span><span class="card__price-meta">do 1,5 godziny</span></p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">📋</div>
+            <h3>Pakiet behawioralny</h3>
+            <p>Trzy spotkania z behawiorystą — konsekwentna praca nad zmianą zachowania psa, weryfikacja postępów i wsparcie na każdym etapie.</p>
+            <a href="/konsultacja-behawioralna-olsztyn/#pakiet" class="card__link">Zobacz pakiet →</a>
+            <p class="card__price"><span class="card__price-amount">500 zł</span><span class="card__price-meta">3 spotkania</span></p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🐾</div>
+            <h3>Spacer socjalizacyjny</h3>
+            <p>Kameralny grupowy spacer — nauka spokojnych spotkań i komunikacji z innymi psami oraz ludźmi pod okiem trenerki.</p>
+            <a href="/spacery-socjalizacyjne-olsztyn/" class="card__link">Jak wygląda spacer →</a>
+            <p class="card__price"><span class="card__price-amount">70 zł</span><span class="card__price-meta">do 2 godz. · max&nbsp;6&nbsp;osób</span></p>
+          </article>
+        </div>
+
+        <p class="pricing-note">
+          Ceny dotyczą zajęć w Olsztynie i najbliższych okolicach. Zapisy i pytania — przez
+          <a href="#kontakt">formularz kontaktowy</a> lub na socialach:
+          <a href="https://www.instagram.com/psim.sposobem/" target="_blank" rel="noopener">Instagram</a> ·
+          <a href="https://www.tiktok.com/@psim.sposobem" target="_blank" rel="noopener">TikTok</a> ·
+          <a href="https://www.facebook.com/psimsposobem" target="_blank" rel="noopener">Facebook</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== OBSZAR DZIAŁANIA ===== -->
+    <section id="obszar" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Lokalizacja i dojazd</p>
+          <h2>Gdzie prowadzę zajęcia — Olsztyn, okolice i dojazd</h2>
+          <p class="section__intro">
+            Spotykamy się tam, gdzie nauka ma największy sens: w Twoim domu, na codziennych trasach
+            spacerowych albo w spokojnym terenie nad Jeziorem Długim.
+          </p>
+        </div>
+
+        <div class="area-grid">
+          <article class="area-card">
+            <h3>Olsztyn — wszystkie dzielnice i plener</h3>
+            <p>
+              Prowadzę treningi i konsultacje z dojazdem na terenie całego Olsztyna — m.in. Jaroty,
+              Pieczewo, Nagórki, Dajtki, Gutkowo, Redykajny, Likusy, Kortowo, Śródmieście, Zatorze
+              i osiedle Generałów — a także spotkania plenerowe w okolicach <strong>Jeziora Długiego</strong>.
+            </p>
+          </article>
+          <article class="area-card">
+            <h3>Okolice Olsztyna i dalszy dojazd (nawet Ostróda)</h3>
+            <p>
+              Dojeżdżam również poza granice miasta w województwie warmińsko-mazurskim — m.in. do
+              miejscowości Bartąg, Stawiguda, Dywity, Barczewo, Jonkowo czy Gietrzwałd. Po wcześniejszym
+              ustaleniu możliwy jest także dalszy dojazd, nawet w okolice <strong>Ostródy</strong>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALERIA ===== -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Galeria</p>
+          <h2>Zdjęcia z treningów i spacerów w Olsztynie</h2>
+          <p class="section__intro">
+            Chwile z naszych indywidualnych zajęć i kameralnych spacerów socjalizacyjnych.
+            Więcej aktualności i opinie opiekunów znajdziesz też na
+            <a href="https://www.facebook.com/psimsposobem/reviews" target="_blank" rel="noopener">Facebooku Psim Sposobem</a>.
+          </p>
+        </div>
+        <div class="gallery">
+          <img src="/assets/galeria-1-sm.webp" srcset="/assets/galeria-1-sm.webp 600w, /assets/galeria-1.webp 1200w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="1200" height="900" alt="Spacer socjalizacyjny z psami nad jeziorem w Olsztynie" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-2-sm.webp" srcset="/assets/galeria-2-sm.webp 600w, /assets/galeria-2.webp 1200w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="1200" height="900" alt="Trening psa na spacerze przy promenadzie nad jeziorem w Olsztynie" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-3-sm.webp" srcset="/assets/galeria-3-sm.webp 450w, /assets/galeria-3.webp 675w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="675" height="1200" alt="Pies w lesie podczas indywidualnych zajęć szkoleniowych w Olsztynie" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-4-sm.webp" srcset="/assets/galeria-4-sm.webp 540w, /assets/galeria-4.webp 900w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="900" height="1200" alt="Biały owczarek szwajcarski nad wodą podczas szkolenia psa" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-5-sm.webp" srcset="/assets/galeria-5-sm.webp 450w, /assets/galeria-5.webp 675w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="675" height="1200" alt="Mały pies na luźnej smyczy podczas spaceru treningowego" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-6-sm.webp" srcset="/assets/galeria-6-sm.webp 540w, /assets/galeria-6.webp 900w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="900" height="1200" alt="Border collie skupiony na opiekunie podczas treningu w Olsztynie" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-7-sm.webp" srcset="/assets/galeria-7-sm.webp 600w, /assets/galeria-7.webp 1200w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="1200" height="800" alt="Uśmiechnięta uczestniczka spaceru socjalizacyjnego z psami na leśnej ścieżce" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-8-sm.webp" srcset="/assets/galeria-8-sm.webp 540w, /assets/galeria-8.webp 800w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="800" height="1200" alt="Kameralna grupa opiekunów z psami podczas zajęć w lesie pod Olsztynem" loading="lazy" decoding="async" />
+          <img src="/assets/galeria-9-sm.webp" srcset="/assets/galeria-9-sm.webp 600w, /assets/galeria-9.webp 1200w" sizes="(max-width: 520px) 92vw, (max-width: 880px) 46vw, 350px" width="1200" height="800" alt="Opiekunowie z psami na smyczach ćwiczący spokojne mijanie na leśnej ścieżce" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Pytania i odpowiedzi</p>
+          <h2>Najczęstsze pytania o szkolenie i konsultacje behawioralne</h2>
+          <p class="section__intro">
+            Zebrałam odpowiedzi na pytania, które najczęściej padają przed pierwszym spotkaniem.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Kiedy wybrać behawiorystę psów, a kiedy indywidualny trening?</summary>
+            <p>
+              Trening indywidualny sprawdzi się, gdy chcesz nauczyć psa podstaw posłuszeństwa, przywołania,
+              spokojnego chodzenia na smyczy albo dobrze poprowadzić szczeniaka. Konsultacja behawioralna jest
+              właściwym krokiem przy trudniejszych zachowaniach wynikających z emocji — takich jak lęki,
+              lęk separacyjny, reaktywność na psy lub ludzi, nadpobudliwość czy problemy po adopcji.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Ile kosztuje trener i behawiorysta psów w Olsztynie w Psim Sposobem?</summary>
+            <p>
+              Indywidualny trening psa (1 godzina) kosztuje 120 zł, konsultacja behawioralna (do 1,5 godziny) 200 zł,
+              pakiet behawioralny 3 spotkań 500 zł, a grupowy spacer socjalizacyjny (do 2 godzin, maks. 6 osób) 70 zł.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Gdzie odbywają się zajęcia i czy możliwy jest dojazd poza Olsztyn?</summary>
+            <p>
+              Zajęcia odbywają się w Olsztynie — w plenerze (m.in. w okolicach Jeziora Długiego) lub z dojazdem
+              do domu opiekuna we wszystkich dzielnicach miasta. Po wcześniejszym ustaleniu możliwy jest także dojazd
+              do okolicznych miejscowości oraz dalej w regionie, m.in. w kierunku Stawigudy, Dywit, Barczewa,
+              Jonkowa, Gietrzwałdu czy Ostródy.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Jak wygląda pierwsza konsultacja behawioralna?</summary>
+            <p>
+              Spotkanie trwa do 1,5 godziny i obejmuje szczegółowy wywiad o codziennym życiu psa, jego zdrowiu i historii,
+              obserwację zachowania w naturalnych warunkach oraz omówienie przyczyn problemu. Po konsultacji otrzymujesz
+              dopasowany, praktyczny plan pracy do wdrożenia krok po kroku.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Jakimi metodami pracujesz z psami?</summary>
+            <p>
+              Pracuję wyłącznie metodami opartymi na pozytywnym wzmocnieniu, zrozumieniu psiej komunikacji i budowaniu
+              wzajemnego zaufania — bez przemocy, kar fizycznych i narzędzi awersyjnych. Zależy mi na trwałych efektach
+              oraz dobrym samopoczuciu psa i opiekuna.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Czy prowadzisz zajęcia ze szczeniakami i psami ze schroniska?</summary>
+            <p>
+              Tak. Indywidualne spotkania świetnie sprawdzają się zarówno w pierwszych miesiącach ze szczeniakiem
+              (nauka zasad domowych, socjalizacja, smycz), jak i w przypadku psów dorosłych czy adoptowanych,
+              które potrzebują spokojnego wprowadzenia w nowe środowisko.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Jak przygotować psa na pierwszy trening lub spacer socjalizacyjny?</summary>
+            <p>
+              Zabierz dobrze dopasowane szelki lub wygodną obrożę, klasyczną dłuższą smycz (nie automatyczną flexi),
+              ulubione miękkie przysmaki w dużej ilości oraz wodę dla psa. Jeśli pies przyjmuje leki lub ma problemy
+              zdrowotne, koniecznie poinformuj o tym przed spotkaniem.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAKT ===== -->
+    <section id="kontakt" class="section">
+      <div class="container grid-2">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h2>Umów trening lub konsultację behawioralną</h2>
+          <p>
+            Masz pytania albo chcesz umówić zajęcia w Olsztynie lub z dojazdem w okolicy?
+            Napisz krótko o swoim psie przez formularz lub odezwij się na socialach — odpiszę najszybciej, jak to możliwe.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-list__icon" aria-hidden="true">📍</span>
+              <span><strong>Gdzie pracuję</strong><br />Olsztyn i okolice (dojazd także w regionie, m.in. aż po Ostródę) lub zajęcia nad Jeziorem Długim</span>
+            </li>
+            <li>
+              <span class="contact-list__icon" aria-hidden="true">✉️</span>
+              <span><strong>E-mail</strong><br /><a href="mailto:zkrzeminska25@gmail.com">zkrzeminska25@gmail.com</a></span>
+            </li>
+          </ul>
+
+          <div class="socials">
+            <a class="social" href="https://www.instagram.com/psim.sposobem/" target="_blank" rel="noopener" aria-label="Instagram Psim Sposobem">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.86s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2Zm0 1.95c-3.15 0-3.52.01-4.76.07-.9.04-1.39.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.32-.28.81-.32 1.71-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.04.9.19 1.39.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.13.81.28 1.71.32 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c.9-.04 1.39-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.32.28-.81.32-1.71.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.04-.9-.19-1.39-.32-1.71a2.85 2.85 0 0 0-.69-1.06 2.85 2.85 0 0 0-1.06-.69c-.32-.13-.81-.28-1.71-.32-1.24-.06-1.61-.07-4.76-.07Zm0 3.32a4.53 4.53 0 1 1 0 9.06 4.53 4.53 0 0 1 0-9.06Zm0 1.95a2.58 2.58 0 1 0 0 5.16 2.58 2.58 0 0 0 0-5.16Zm5.77-2.17a1.06 1.06 0 1 1-2.12 0 1.06 1.06 0 0 1 2.12 0Z"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a class="social" href="https://www.tiktok.com/@psim.sposobem" target="_blank" rel="noopener" aria-label="TikTok Psim Sposobem">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.1v12.05a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.78.12V8.4a5.7 5.7 0 0 0-.78-.05A5.66 5.66 0 1 0 15.5 14V8.3a7.34 7.34 0 0 0 4.32 1.38V6.58a4.3 4.3 0 0 1-3.22-.76Z"/></svg>
+              <span>TikTok</span>
+            </a>
+            <a class="social" href="https://www.facebook.com/psimsposobem" target="_blank" rel="noopener" aria-label="Facebook Psim Sposobem">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <form class="contact-form" action="https://airform.io/zkrzeminska25@gmail.com" method="POST">
+            <input type="hidden" name="temat" value="Nowa wiadomość ze strony psimsposobem.pl" />
+            <!-- honeypot antyspam (sprawdzany w js/main.js); ukrycie inline, żeby nie zależało od cache CSS -->
+            <input type="text" name="firma" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="form-row">
+              <label for="cf-name">Imię i nazwisko</label>
+              <input id="cf-name" type="text" name="name" required placeholder="Jak się do Ciebie zwracać?" />
+            </div>
+            <div class="form-row">
+              <label for="cf-email">E-mail</label>
+              <input id="cf-email" type="email" name="email" required placeholder="twoj@email.pl" />
+            </div>
+            <div class="form-row">
+              <label for="cf-dog">Pies (rasa, wiek) i miejscowość</label>
+              <input id="cf-dog" type="text" name="pies" placeholder="np. labrador, 8 miesięcy, Olsztyn Jaroty" />
+            </div>
+            <div class="form-row">
+              <label for="cf-msg">Wiadomość</label>
+              <textarea id="cf-msg" name="message" rows="5" required placeholder="Opisz krótko, w czym mogę pomóc..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Wyślij wiadomość</button>
+            <p class="form-status" role="status" aria-live="polite" hidden></p>
+            <p class="form-note">
+              Wysyłając formularz, zgadzasz się na kontakt w sprawie zapytania.
+              Szczegóły znajdziesz w <a href="/polityka-prywatnosci/">Polityce prywatności</a>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
@@ -236,14 +629,20 @@
         <span class="brand__mark" aria-hidden="true">🐾</span>
         <span class="brand__text">Psim Sposobem</span>
       </div>
+      <nav class="footer__nav" aria-label="Usługi i informacje">
+        <a href="/konsultacja-behawioralna-olsztyn/">Konsultacja behawioralna</a>
+        <a href="/szkolenie-psow-olsztyn/">Szkolenie psów</a>
+        <a href="/spacery-socjalizacyjne-olsztyn/">Spacery socjalizacyjne</a>
+        <a href="/polityka-prywatnosci/">Polityka prywatności</a>
+      </nav>
       <p class="footer__meta">
-        Zofia Krzemińska · Olsztyn i okolice ·
+        Zofia Krzemińska · Trener i behawiorysta psów · Olsztyn i okolice ·
         <a href="mailto:zkrzeminska25@gmail.com">zkrzeminska25@gmail.com</a>
       </p>
-      <p class="footer__copy">© <span id="year"></span> Psim Sposobem. Wszelkie prawa zastrzeżone.</p>
+      <p class="footer__copy">© <span id="year">2026</span> Psim Sposobem. Wszelkie prawa zastrzeżone.</p>
     </div>
   </footer>
 
-  <script src="js/main.js?v=3"></script>
+  <script src="/js/main.js?v=4"></script>
 </body>
 </html>

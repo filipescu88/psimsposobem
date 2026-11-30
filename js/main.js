@@ -1,25 +1,30 @@
 // Rok w stopce
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearEl = document.getElementById("year");
+if (yearEl) {
+  yearEl.textContent = new Date().getFullYear();
+}
 
 // Menu mobilne
 const toggle = document.querySelector(".nav__toggle");
 const links = document.querySelector(".nav__links");
 
-toggle.addEventListener("click", () => {
-  const open = links.classList.toggle("open");
-  toggle.setAttribute("aria-expanded", String(open));
-});
+if (toggle && links) {
+  toggle.addEventListener("click", () => {
+    const open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(open));
+  });
 
-// Zamknij menu po kliknięciu w link
-links.querySelectorAll("a").forEach((a) =>
-  a.addEventListener("click", () => {
-    links.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-  })
-);
+  // Zamknij menu po kliknięciu w link
+  links.querySelectorAll("a").forEach((a) =>
+    a.addEventListener("click", () => {
+      links.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+    })
+  );
+}
 
 // Formularz kontaktowy — wysyłka AJAX-em (airform.io nie obsługuje
-// własnego redirectu, więc po sukcesie przechodzimy na dziekujemy.html)
+// własnego redirectu, więc po sukcesie przechodzimy na /dziekujemy.html)
 const form = document.querySelector(".contact-form");
 
 if (form) {
@@ -31,7 +36,7 @@ if (form) {
 
     // honeypot: boty wypełniają ukryte pole — udajemy sukces bez wysyłki
     if (form.elements.firma && form.elements.firma.value) {
-      window.location.href = "dziekujemy.html";
+      window.location.href = "/dziekujemy.html";
       return;
     }
 
@@ -46,7 +51,7 @@ if (form) {
     })
       .then((r) => {
         if (r.type === "opaqueredirect" || r.ok) {
-          window.location.href = "dziekujemy.html";
+          window.location.href = "/dziekujemy.html";
         } else {
           throw new Error("HTTP " + r.status);
         }
